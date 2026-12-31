@@ -7,6 +7,10 @@ You can search music name and it will show you 5 top results
 
 Music plays through cvlc
 
+Ensure vlc is present path
+
+Install deno(windows)
+
 Streams audio  through yt-dlp
 
 ## Install dependencies
