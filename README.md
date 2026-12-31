@@ -21,3 +21,5 @@ Run
 python ytplay.py
 ```
 
+## Screenshots
+<img width="1348" height="736" alt="screenshot-2026-12-31_11-50-32-foot" src="https://github.com/user-attachments/assets/6a89d5ad-67ca-40ed-bf99-38150e1f1160" />
